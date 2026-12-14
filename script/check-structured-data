@@ -11,7 +11,7 @@ require "nokogiri"
 require "uri"
 
 ROOT = ARGV[0] || "_site"
-SKIP = %r{/(ggj2021|ggj2022|ggj2024|tojam2024)/} # Unity exports, not ours
+SKIP = %r{/(ggj2021|ggj2022|ggj2023|ggj2024|tojam2024)/} # Unity exports, not ours
 POST = %r{\A/\d{4}/\d{2}/\d{2}/[^/]+/index\.html\z}
 ISO8601 = /\A\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})\z/
 

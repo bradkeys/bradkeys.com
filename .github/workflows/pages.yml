@@ -32,7 +32,7 @@ jobs:
       - run: >
           bundle exec htmlproofer ./_site
           --disable-external --no-enforce-https
-          --ignore-files "/\/(ggj2021|ggj2022|ggj2024|tojam2024)\//"
+          --ignore-files "/\/(ggj2021|ggj2022|ggj2023|ggj2024|tojam2024)\//"
         env:
           LANG: C.UTF-8
       # Every post needs one valid BlogPosting and the home page a valid Person;
@@ -43,7 +43,7 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/vnu" vnu-jar@26.10.12
           find _site -name '*.html' \
-            -not -path '*/ggj2021/*' -not -path '*/ggj2022/*' \
+            -not -path '*/ggj2021/*' -not -path '*/ggj2022/*' -not -path '*/ggj2023/*' \
             -not -path '*/ggj2024/*' -not -path '*/tojam2024/*' -print0 \
             | xargs -0 java -jar "$RUNNER_TEMP/vnu/node_modules/vnu-jar/build/dist/vnu.jar" --errors-only
       - uses: actions/upload-pages-artifact@v5
