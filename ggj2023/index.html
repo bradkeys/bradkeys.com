@@ -4,11 +4,13 @@
     <meta charset="utf-8">
     <meta name="robots" content="noindex">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="color-scheme" content="dark">
     <title>Too Many Horse Whisperers</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
   <body>
+    <main>
     <div id="unity-container" class="unity-desktop">
       <div id="unity-fullscreen-container">
         <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
@@ -28,6 +30,43 @@
         <div id="unity-build-title">Too Many Horse Whisperers</div>
       </div>
     </div>
+    <section id="about">
+      <h1>Too Many Horse Whisperers</h1>
+      <p>A two-player co-op card game made for Global Game Jam 2023 by Matthew Miner and Brad Keys.
+        You and a partner steer one hero out of a cave full of skeletons, but neither of you can see the other's plan.</p>
+
+      <h2>Getting started</h2>
+      <ol>
+        <li>Both players open this page, on separate computers or in two browser tabs.</li>
+        <li>One player types a name and clicks <strong>Host New Game</strong>. Hosting takes about 20 seconds.</li>
+        <li>The host shares the 6-character game code. The other player types a name and the code, then clicks <strong>Join Game</strong>.</li>
+      </ol>
+
+      <h2>Each round</h2>
+      <ol>
+        <li><strong>Discard:</strong> each player throws away one card from their hand of five.</li>
+        <li><strong>Queue:</strong> each player picks four cards in order. Your partner's cards show as <strong>?</strong> until they play.</li>
+        <li><strong>Play:</strong> the two queues take turns, one card at a time. Then every skeleton takes a step toward the hero.</li>
+      </ol>
+
+      <h2>Cards</h2>
+      <ul>
+        <li><strong>Move north, east, south or west:</strong> step one tile that way.</li>
+        <li><strong>Move random:</strong> step in a random direction.</li>
+        <li><strong>Attack:</strong> defeat every skeleton next to the hero, diagonals included.</li>
+        <li><strong>Defend:</strong> block skeleton hits for the rest of the round.</li>
+        <li><strong>Do nothing:</strong> stand still.</li>
+      </ul>
+
+      <h2>Winning and losing</h2>
+      <ul>
+        <li>You win when the hero ends a round on the exit.</li>
+        <li>You lose when a skeleton reaches the hero while it isn't defending.</li>
+      </ul>
+
+      <p class="tip">Talk it over. You can say what you plan to play, but you can't see your partner's cards, so plans go wrong in funny ways.</p>
+    </section>
+    </main>
     <script>
       let canvas = document.querySelector("#unity-canvas");
       let fullscreenContainer = document.querySelector("#unity-fullscreen-container");
